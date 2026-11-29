@@ -1,0 +1,64 @@
+/*
+ * ============================================================================
+ * PROJECTE: step-quiz-commons (Step Quiz)
+ * FITXER: css/peces.css   (a step-quiz-commons: fitxers/peces.css)
+ *
+ * FITXER COMÚ: ve de step-quiz/step-quiz-commons i se sobreescriu sol cada dia.
+ * No l'editis al web: els colors propis del web van al seu CSS, després
+ * d'aquest, amb les variables --peces-*.
+ *
+ * ROL: L'aspecte per defecte del taulell de peces (fitxers/peces-svg.js) i de
+ *      la mà que fa el gest (fitxers/gest.js).
+ * ============================================================================
+ */
+.peces-taulell {
+    touch-action: none;
+    user-select: none;
+    -webkit-user-select: none;
+}
+.peces-punt {
+    fill: var(--peces-punt, #c9d0de);
+}
+.peca {
+    fill: var(--peces-a, #2b59c3);
+    stroke: var(--peces-vora, #ffffff);
+    stroke-width: 2.5px;
+    stroke-linejoin: round;
+    cursor: grab;
+}
+.peca.b {
+    fill: var(--peces-b, #1e3f8f);
+}
+.peca.c {
+    fill: var(--peces-c, #f2c230);
+}
+.peca.d {
+    fill: var(--peces-d, #e4572e);
+}
+.peca.e {
+    fill: var(--peces-e, #1d7a4f);
+}
+/* La peça triada (amb el focus, també després de tocar-la): la vora gruixuda */
+.peca:focus {
+    outline: none;
+    stroke: var(--peces-focus, #f2c230);
+    stroke-width: 4px;
+}
+.peca.arrossegant {
+    cursor: grabbing;
+    opacity: 0.92;
+}
+.peca.fixa {
+    cursor: default;
+    fill: var(--peces-fixa, #dfe4ee);
+}
+.peca.solapada {
+    stroke: var(--peces-solapada, #e4572e);
+    stroke-width: 4px;
+    stroke-dasharray: 6 4;
+}
+@media (prefers-reduced-motion: reduce) {
+    .peca {
+        transition: none;
+    }
+}

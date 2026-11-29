@@ -119,5 +119,70 @@
         unesAltres: 'Unes altres 7 sanefes',
         senseCodi: 'Aquesta activitat no dona codi.',
         fotosAviat: 'Aviat: fotos de sanefes reals de Barcelona.',
+
+        // ── Omple el pla ───────────────────────────────────────────────────
+        pla: {
+            vertex: {
+                explica:
+                    'Envolta el punt vermell de polígons regulars fins a tancar-lo: sense forats i sense que se solapin. Si creus que no es pot, digues-ho.',
+                ajuda: 'Cada botó posa el polígon tocant el punt, a continuació de l’últim. També pots arrossegar les peces i tocar-les per girar-les.',
+                reptes: {
+                    V1: { nom: 'Triangles', consigna: 'Envolta el punt només amb triangles equilàters.' },
+                    V2: { nom: 'Quadrats', consigna: 'Envolta el punt només amb quadrats.' },
+                    V3: { nom: 'Hexàgons', consigna: 'Envolta el punt només amb hexàgons regulars.' },
+                    V4: { nom: 'Pentàgons', consigna: 'Envolta el punt només amb pentàgons regulars.' },
+                    V5: { nom: 'Octàgons i quadrats', consigna: 'Envolta el punt amb octàgons i quadrats.' },
+                    V6: { nom: 'Triangles i hexàgons', consigna: 'Envolta el punt amb triangles i hexàgons.' },
+                },
+                noms: { 3: 'un triangle', 4: 'un quadrat', 5: 'un pentàgon', 6: 'un hexàgon', 8: 'un octàgon' },
+                afegeix: nom => `Afegeix ${nom}`,
+                treu: 'Treu l’últim',
+                comenca: 'Torna a començar',
+                noEsPot: 'No es pot fer',
+                pecaEtiqueta: (nom, i) => `Peça ${i}: ${nom}`,
+                estats: {
+                    forat: 'Encara queda un forat al voltant del punt.',
+                    solapen: 'Hi ha peces que se solapen al voltant del punt.',
+                    soltes: 'Hi ha alguna peça que no toca el punt.',
+                    paleta: 'En aquest repte no hi va aquest polígon.',
+                    nomesQuadrats: 'Tanca, però només amb quadrats. Fes-ho amb octàgons i quadrats.',
+                    nomesTriangles: 'Tanca, però només amb triangles. Fes-ho amb triangles i hexàgons junts.',
+                    nomesHexagons: 'Tanca, però només amb hexàgons. Fes-ho amb triangles i hexàgons junts.',
+                    xato: 'Tanca, i també omple el pla, però és un mosaic més difícil. Ara prova d’alternar triangles i hexàgons.',
+                    noEsRepeteix:
+                        'Tanca el vèrtex, però en aquest ordre no es pot fer igual a tots els vèrtexs. Prova un altre ordre.',
+                },
+                fet: {
+                    V1: '6 triangles: 6 · 60° = 360°. Així omplen el pla.',
+                    V2: '4 quadrats: 4 · 90° = 360°, com el panot de la flor de Barcelona.',
+                    V3: '3 hexàgons: 3 · 120° = 360°, com el panot de Gaudí del passeig de Gràcia.',
+                    V4: 'Cada angle d’un pentàgon regular fa 108°: amb 3 queda un forat i amb 4 se solapen. No es pot.',
+                    V5: '90° + 135° + 135° = 360°. És un dibuix molt habitual als terres de rajola hidràulica.',
+                    V6: '60° + 120° + 60° + 120° = 360°, i a tots els vèrtexs igual.',
+                },
+                fetTitol: 'Fet!',
+                noEsPotMal: 'Sí que es pot. Torna-ho a provar.',
+                noEsPotAviat: 'Prova-ho primer: posa’n uns quants i mira què passa.',
+                mosaic: 'Així omple el pla:',
+            },
+            escher: {
+                explica:
+                    'Mou els punts dels dos costats de color. Els altres dos costats canvien sols: són la seva còpia amb un moviment. Per això les peces sempre encaixen.',
+                modes: { translacio: 'Translació', gir: 'Gir de 90°', lliscament: 'Lliscament' },
+                ajudaModes: {
+                    translacio: 'El costat esquerre es copia a la dreta, i el de sota, a dalt.',
+                    gir: 'El costat esquerre gira 90° fins a sota, i el de dalt, fins a la dreta.',
+                    lliscament: 'El costat esquerre es copia a la dreta capgirat, i el de sota, a dalt.',
+                },
+                costats: { A: 'esquerre', Bsota: 'de sota', Bdalt: 'de dalt' },
+                punt: (costat, i) => `Punt ${i} del costat ${costat}`,
+                exemple: 'Un exemple',
+                quadrat: 'Torna al quadrat',
+                creua: 'La vora es creua amb ella mateixa: així les peces se solaparien. Mou el punt enrere.',
+                teclat: 'Arrossega els punts. Amb el teclat: Tab tria un punt i les fletxes el mouen.',
+                historia:
+                    'M. C. Escher (1898–1972) va estudiar els mosaics de l’Alhambra i va fer peixos, ocells i llangardaixos que omplen el pla d’aquesta manera.',
+            },
+        },
     };
 });

@@ -15,6 +15,7 @@ const { spawnSync } = require('child_process');
 const ARREL = path.resolve(__dirname, '..');
 const TESTS = [
     ['Motors (isometries, grups, detector, arbre, motius, lliçons)', 'tests/motor.test.js'],
+    ['Omple el pla (vèrtex, mosaics, Escher)', 'tests/pla.test.js'],
     ['Fotos', 'tests/fotos.test.js'],
     ['Repositori', 'tests/repo.test.js'],
     ['Versions dels CSS i JS (?v=)', 'tools/versio.py', ['--comprova']],

@@ -61,7 +61,7 @@ comprova(reptes == 4 and set(per) == {2}, f'js/motor/llicons.js: 2 reptes per ll
 comprova('2 reptes' in readme, 'README.md: a cada lliçó, 2 reptes')
 
 # 5. localStorage
-for f in ('js/ui/taller.js', 'js/ui/apren.js'):
+for f in ('js/ui/taller.js', 'js/ui/apren.js', 'js/ui/pla.js'):
     for clau in re.findall(r"'(mosaics:v1:\w+)'", llegeix(f)):
         comprova(f'`{clau}`' in readme, f'README.md: falta la clau `{clau}`')
 

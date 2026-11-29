@@ -5,3 +5,7 @@
 _headers
 _uploads/
 *.json
+# Fitxers comuns (step-quiz-commons): no es reformaten aquí
+js/motor/peces.js
+js/ui/peces-svg.js
+css/peces.css

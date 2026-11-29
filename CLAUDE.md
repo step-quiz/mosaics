@@ -31,7 +31,8 @@ repositori, si n'hi ha més avall, manen sobre aquestes quan diuen una altra cos
 ## Aquest repositori
 
 **Mosaics de Barcelona** (`mosaics.step-quiz.net`): sanefes (els 7 grups dels frisos) i moviments del pla.
-Tres parts: Aprèn, Taller i Classifica. Llegeix primer:
+Quatre parts: Aprèn, Taller, Classifica i Omple el pla (`pla.html`: el vèrtex i els mosaics, la rajola d'Escher).
+Llegeix primer:
 
 - [`README.md`](README.md)
 - [`docs/SPEC.md`](docs/SPEC.md) (l'especificació, en anglès)
@@ -40,6 +41,9 @@ Tres parts: Aprèn, Taller i Classifica. Llegeix primer:
 Ha de funcionar **obrint `index.html` amb doble clic** (`file://`): scripts clàssics, cap mòdul ES, cap `fetch`,
 cap petició a internet. Els grups es defineixen amb generadors i clausura (`js/motor/grups.js`), mai llistant-ne els
 elements a mà; el detector de `js/motor/deteccio.js` no pot fer servir `grups.js`.
+
+**Fitxers comuns** (de `step-quiz-commons`, no es toquen aquí): `js/motor/peces.js`, `js/ui/peces-svg.js` i
+`css/peces.css`. Un canvi en aquests fitxers es fa a `step-quiz-commons/fitxers/` i es copia amb `sincronitza.py`.
 
 **Fotos:** només les que doni l'usuari (fetes per ell, per companys o per alumnes amb permís), passades per
 `tools/prepara-fotos.py`. La clau (`grup`) la confirma l'usuari; no la dedueixis mai de memòria.

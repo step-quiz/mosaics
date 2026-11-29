@@ -411,6 +411,147 @@ select:focus-visible,
     font-weight: 600;
 }
 
+/* ── Omple el pla (pla.html) ───────────────────────────────────────────── */
+.consigna {
+    font-weight: 700;
+}
+.taulell-pla {
+    display: block;
+    width: 100%;
+    max-width: 440px;
+    height: auto;
+    margin: 8px auto;
+    background: var(--m-fons);
+    border-radius: 8px;
+}
+.taulell-pla .peca {
+    stroke: var(--m-objectiu);
+    stroke-width: 1.5px;
+}
+.taulell-pla .peca.n3,
+.mosaic-pla .n3 {
+    fill: var(--m-c0);
+}
+.taulell-pla .peca.n4,
+.mosaic-pla .n4 {
+    fill: var(--m-c1);
+}
+.taulell-pla .peca.n5,
+.taulell-pla .peca.n8,
+.mosaic-pla .n8 {
+    fill: var(--m-c2);
+}
+.taulell-pla .peca.n6,
+.mosaic-pla .n6 {
+    fill: var(--m-c3);
+}
+.taulell-pla .peca:focus {
+    stroke: var(--info);
+    stroke-width: 3.5px;
+}
+.taulell-pla .peca.solapada {
+    stroke: var(--error);
+    stroke-width: 3px;
+    stroke-dasharray: 6 4;
+}
+.v-punt {
+    fill: var(--error);
+    stroke: var(--m-fons);
+    stroke-width: 0.03;
+}
+.mosaic-pla {
+    display: block;
+    width: 100%;
+    height: auto;
+    background: var(--m-fons);
+    border-radius: 8px;
+}
+.mosaic-pla .m-pol {
+    stroke: var(--m-objectiu);
+    stroke-width: 1px;
+}
+.escher {
+    display: grid;
+    grid-template-columns: minmax(0, 300px) minmax(0, 1fr);
+    gap: 12px;
+    align-items: start;
+}
+@media (max-width: 760px) {
+    .escher {
+        grid-template-columns: 1fr;
+    }
+}
+.peca-escher {
+    display: block;
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    margin: 0 auto;
+    background: var(--m-fons);
+    border-radius: 8px;
+    touch-action: none;
+    user-select: none;
+    -webkit-user-select: none;
+}
+.e-guia {
+    fill: none;
+    stroke: var(--m-vora);
+    stroke-width: 1px;
+    stroke-dasharray: 4 4;
+}
+.e-peca {
+    fill: var(--m-franja);
+    stroke: var(--m-objectiu);
+    stroke-width: 1.5px;
+}
+.e-peca.e-mal {
+    fill: var(--error-fons);
+    stroke: var(--error);
+}
+.e-costat {
+    fill: none;
+    stroke-width: 4px;
+    stroke-linejoin: round;
+}
+.e-costat.e-A {
+    stroke: var(--m-c0);
+}
+.e-costat.e-B {
+    stroke: var(--m-c1);
+}
+.e-nansa {
+    stroke: var(--m-fons);
+    stroke-width: 0.015;
+    cursor: grab;
+}
+.e-nansa.e-A {
+    fill: var(--m-c0);
+}
+.e-nansa.e-B {
+    fill: var(--m-c1);
+}
+.e-nansa:focus {
+    outline: none;
+    stroke: var(--info);
+    stroke-width: 0.03;
+}
+.e-copia {
+    stroke: var(--m-objectiu);
+    stroke-width: 1px;
+}
+.e-copia.t0 {
+    fill: var(--m-c2);
+}
+.e-copia.t1 {
+    fill: var(--m-c1);
+}
+.e-copia.t2 {
+    fill: var(--m-c3);
+}
+.e-copia.t3 {
+    fill: var(--m-c0);
+}
+
 /* ── Retroacció ────────────────────────────────────────────────────────── */
 .feedback .fb {
     margin: 8px 0;

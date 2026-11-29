@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ca">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Omple el pla · Mosaics de Barcelona</title>
+    <meta name="description" content="Polígons regulars al voltant d'un vèrtex i peces d'Escher que omplen el pla.">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/tokens.css?v=d0364676">
+    <link rel="stylesheet" href="css/peces.css?v=1bf4f240">
+    <link rel="stylesheet" href="css/mosaics.css?v=beba838b">
+</head>
+<body>
+    <header class="capcalera">
+        <h1><a href="index.html">Mosaics de Barcelona</a></h1>
+        <nav class="navegacio" aria-label="Seccions">
+            <a href="apren.html">Aprèn</a>
+            <a href="taller.html">Taller</a>
+            <a href="classifica.html">Classifica</a>
+            <a href="pla.html" aria-current="page">Omple el pla</a>
+        </nav>
+    </header>
+
+    <main class="principal pla">
+        <section class="panell" aria-labelledby="t-vertex">
+            <h2 id="t-vertex">1. Al voltant d’un vèrtex</h2>
+            <p id="explica-vertex"></p>
+            <div class="fila" id="reptes-vertex" role="group" aria-label="Reptes"></div>
+            <p class="consigna" id="consigna-vertex"></p>
+            <svg id="taulell-vertex" class="taulell-pla" role="application" aria-labelledby="consigna-vertex" aria-describedby="ajuda-vertex"></svg>
+            <div class="accions" id="accions-vertex"></div>
+            <div id="feedback-vertex" class="feedback" aria-live="polite"></div>
+            <div id="mosaic-vertex" hidden>
+                <p id="titol-mosaic"></p>
+                <svg id="svg-mosaic" class="mosaic-pla" role="img"></svg>
+            </div>
+            <p class="nota" id="ajuda-vertex"></p>
+        </section>
+
+        <section class="panell" aria-labelledby="t-escher">
+            <h2 id="t-escher">2. La peça d’Escher</h2>
+            <p id="explica-escher"></p>
+            <fieldset class="grups" id="modes-escher">
+                <legend class="sr">Moviment</legend>
+            </fieldset>
+            <p class="nota" id="ajuda-mode"></p>
+            <div class="escher">
+                <svg id="svg-peca" class="peca-escher" role="application" aria-describedby="teclat-escher"></svg>
+                <svg id="svg-escher" class="mosaic-pla" role="img"></svg>
+            </div>
+            <div id="feedback-escher" class="feedback" aria-live="polite"></div>
+            <div class="accions">
+                <button type="button" class="btn btn-petit" id="btn-exemple"></button>
+                <button type="button" class="btn btn-petit" id="btn-quadrat"></button>
+            </div>
+            <p class="nota" id="teclat-escher"></p>
+            <p class="nota" id="historia-escher"></p>
+        </section>
+    </main>
+
+    <footer class="peu">
+        <p>
+            Material desenvolupat per David Arso Civil per al Departament de Matemàtiques de l’INS Miquel Tarradell.
+            Contingut sota CC BY-NC-SA 4.0, codi sota llicència MIT. <a href="LLICENCIA.md">Llicència</a>.
+        </p>
+    </footer>
+
+    <script src="js/motor/isometries.js?v=d82311ea"></script>
+    <script src="js/motor/pla.js?v=9a1c17ca"></script>
+    <script src="js/motor/escher.js?v=5d4008f0"></script>
+    <script src="js/motor/peces.js?v=5b93147d"></script>
+    <script src="js/ui/textos.js?v=7cc67385"></script>
+    <script src="js/ui/peces-svg.js?v=7b03eced"></script>
+    <script src="js/ui/pla.js?v=0bd1f63f"></script>
+</body>
+</html>

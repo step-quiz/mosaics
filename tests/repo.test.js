@@ -55,13 +55,15 @@ suite('1. Fitxers citats i ordre dels scripts');
             'js/motor/isometries.js js/motor/grups.js js/motor/deteccio.js js/motor/motiu.js js/ui/textos.js js/ui/pinta.js js/ui/taller.js',
         'classifica.html':
             'js/motor/atzar.js js/motor/isometries.js js/motor/grups.js js/motor/deteccio.js js/motor/arbre.js js/motor/motiu.js js/ui/textos.js js/ui/pinta.js js/ui/classifica.js',
+        'pla.html':
+            'js/motor/isometries.js js/motor/pla.js js/motor/escher.js js/motor/peces.js js/ui/textos.js js/ui/peces-svg.js js/ui/pla.js',
     };
-    eq('les 4 pàgines', htmls.slice().sort().join(' '), Object.keys(ORDRE).sort().join(' '));
+    eq('les 5 pàgines', htmls.slice().sort().join(' '), Object.keys(ORDRE).sort().join(' '));
     for (const h of Object.keys(ORDRE)) eq(`${h}: motors → textos → pinta → controlador`, scripts(h), ORDRE[h]);
     const nav = htmls.filter(
-        h => !['apren.html', 'taller.html', 'classifica.html'].every(p => read(h).includes(`href="${p}"`))
+        h => !['apren.html', 'taller.html', 'classifica.html', 'pla.html'].every(p => read(h).includes(`href="${p}"`))
     );
-    ok('totes les pàgines enllacen Aprèn, Taller i Classifica', !nav.length, nav.join(', '));
+    ok('totes les pàgines enllacen Aprèn, Taller, Classifica i Omple el pla', !nav.length, nav.join(', '));
 }
 
 suite('2. Cap petició a internet (i funciona amb doble clic)');
